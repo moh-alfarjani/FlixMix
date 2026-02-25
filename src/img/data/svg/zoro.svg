@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="70 50 260 300" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img">
+  <title>Stylized Green-Haired Anime Face (Smiling)</title>
+  <desc>Original stylized avatar inspired by a green-haired swordsman. Transparent background.</desc>
+  <!-- Transparent background by default -->
+  <!-- Face -->
+  <defs>
+    <clipPath id="faceClip">
+      <ellipse cx="200" cy="210" rx="120" ry="140"/>
+    </clipPath>
+  </defs>
+
+  <!-- Hair back -->
+  <path d="M80 160 C60 100 110 40 200 60 C290 40 340 100 320 160 C300 220 280 240 200 240 C140 240 120 220 80 160 Z"
+        fill="#3aa04a"/>
+
+  <!-- Hair front spikes -->
+  <path d="M120 120 C140 85 165 78 185 95 C200 108 210 98 230 90 C250 82 270 88 290 120 C270 110 250 118 230 126 C212 133 202 145 185 150 C165 156 145 150 120 120 Z"
+        fill="#3fbf5a"/>
+
+  <!-- Face base -->
+  <ellipse cx="200" cy="210" rx="110" ry="130" fill="#f1caa6" />
+
+  <!-- Clip face so hair overlaps nicely -->
+  <g clip-path="url(#faceClip)">
+
+    <!-- Left eyebrow -->
+    <path d="M125 170 Q150 158 170 162" stroke="#6a4b3a" stroke-width="6" stroke-linecap="round" fill="none" />
+
+    <!-- Right eyebrow (scar side) -->
+    <path d="M230 160 Q255 152 275 158" stroke="#6a4b3a" stroke-width="6" stroke-linecap="round" fill="none" />
+
+    <!-- Left eye -->
+    <ellipse cx="155" cy="185" rx="12" ry="9" fill="#fff"/>
+    <circle cx="153" cy="186" r="4" fill="#2b2b2b"/>
+
+    <!-- Right eye partially closed (scar side) -->
+    <path d="M235 180 Q255 176 270 182" stroke="#2b2b2b" stroke-width="4" stroke-linecap="round" fill="none" />
+
+    <!-- Scar across right eye -->
+    <path d="M210 150 L275 190" stroke="#c46b4b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+    <path d="M215 158 L260 188" stroke="#f0a08a" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+
+    <!-- Nose -->
+    <path d="M195 195 Q200 205 198 215" stroke="#b07a60" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Mouth - smiling -->
+    <path d="M160 245 Q200 270 240 245 Q200 285 160 245 Z"
+          fill="#e07b6b" opacity="0.15"/>
+    <path d="M165 245 Q200 268 235 245" stroke="#8c4b43" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Chin shadow -->
+    <ellipse cx="200" cy="300" rx="50" ry="12" fill="#e0b194" opacity="0.65"/>
+  </g>
+
+  <!-- Left ear -->
+  <path d="M110 235 C100 220 100 260 120 270 C115 250 120 240 110 235 Z" fill="#f1caa6"/>
+
+  <!-- Right ear with earring -->
+  <path d="M290 220 C300 210 315 230 295 250 C290 235 295 225 290 220 Z" fill="#f1caa6"/>
+  <!-- Earring (two gold hoops) -->
+  <g transform="translate(285,245)">
+    <circle cx="8" cy="8" r="8" fill="#d8b000"/>
+    <circle cx="20" cy="20" r="6" fill="#d8b000"/>
+  </g>
+
+  <!-- Thin outline for style (optional subtle) -->
+  <ellipse cx="200" cy="210" rx="110" ry="130" fill="none" stroke="#e0a67d" stroke-width="1"/>
+
+</svg>

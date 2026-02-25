@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="70 50 260 300" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img">
+  <title>Iron Man Stylized Avatar</title>
+  <desc>Stylized avatar of Iron Man helmet with red and gold colors and glowing eyes.</desc>
+
+  <defs>
+    <clipPath id="faceClip">
+      <ellipse cx="200" cy="210" rx="110" ry="130"/>
+    </clipPath>
+  </defs>
+
+  <!-- Face base (helmet) -->
+  <ellipse cx="200" cy="210" rx="110" ry="130" fill="#b32400" /> <!-- Dark Red base -->
+
+  <g clip-path="url(#faceClip)">
+    <!-- Gold helmet front -->
+    <path d="M120 110 L280 110 L260 290 L140 290 Z" fill="#d4af37" stroke="#b2880d" stroke-width="4" />
+
+    <!-- Eye sockets -->
+    <rect x="150" y="170" width="40" height="25" rx="8" ry="8" fill="#f0f8ff" stroke="#b2880d" stroke-width="2" />
+    <rect x="210" y="170" width="40" height="25" rx="8" ry="8" fill="#f0f8ff" stroke="#b2880d" stroke-width="2" />
+
+    <!-- Eye glow -->
+    <circle cx="170" cy="185" r="8" fill="#ccf6ff" opacity="0.8"/>
+    <circle cx="230" cy="185" r="8" fill="#ccf6ff" opacity="0.8"/>
+
+    <!-- Mouth slit -->
+    <rect x="160" y="260" width="80" height="15" rx="5" ry="5" fill="#b2880d" />
+
+    <!-- Helmet outlines and segments -->
+    <path d="M140 110 L160 100 L240 100 L260 110" stroke="#8c6a00" stroke-width="4" fill="none" />
+    <path d="M140 290 L160 280 L240 280 L260 290" stroke="#8c6a00" stroke-width="4" fill="none" />
+
+    <line x1="140" y1="110" x2="140" y2="290" stroke="#8c6a00" stroke-width="4" />
+    <line x1="260" y1="110" x2="260" y2="290" stroke="#8c6a00" stroke-width="4" />
+
+    <path d="M180 110 L180 290" stroke="#8c6a00" stroke-width="3" />
+    <path d="M220 110 L220 290" stroke="#8c6a00" stroke-width="3" />
+  </g>
+
+  <!-- Thin outline for face -->
+  <ellipse cx="200" cy="210" rx="110" ry="130" fill="none" stroke="#8c6a00" stroke-width="2" />
+</svg>

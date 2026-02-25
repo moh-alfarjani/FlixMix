@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="70 50 260 300" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img">
+  <title>Walter White from Breaking Bad</title>
+  <desc>Stylized avatar of Walter White with iconic Heisenberg hat. Transparent background.</desc>
+
+  <defs>
+    <clipPath id="faceClip">
+      <ellipse cx="200" cy="210" rx="110" ry="130"/>
+    </clipPath>
+  </defs>
+
+  <!-- Face base -->
+  <ellipse cx="200" cy="210" rx="110" ry="130" fill="#f0d9b5" />
+
+  <!-- Clip face to keep features inside -->
+  <g clip-path="url(#faceClip)">
+
+    <!-- Mustache -->
+    <path d="M165 260 Q200 280 235 260 Q230 275 170 275 Z" fill="#5a3e26" />
+
+    <!-- Beard -->
+    <path d="M150 280 Q200 330 250 280 Q240 340 160 340 Z" fill="#5a3e26"/>
+
+    <!-- Glasses frames -->
+    <rect x="140" y="180" width="45" height="25" rx="6" ry="6" stroke="#000" stroke-width="4" fill="none"/>
+    <rect x="215" y="180" width="45" height="25" rx="6" ry="6" stroke="#000" stroke-width="4" fill="none"/>
+    <line x1="185" y1="195" x2="215" y2="195" stroke="#000" stroke-width="3" />
+
+    <!-- Eyes -->
+    <circle cx="165" cy="195" r="6" fill="#2b2b2b"/>
+    <circle cx="240" cy="195" r="6" fill="#2b2b2b"/>
+
+    <!-- Nose -->
+    <path d="M195 210 Q200 225 198 235" stroke="#b07a60" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Mouth -->
+    <path d="M165 250 Q200 270 235 250" stroke="#8c4b43" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Chin shadow -->
+    <ellipse cx="200" cy="300" rx="50" ry="15" fill="#d3b58d" opacity="0.6"/>
+
+  </g>
+
+  <!-- Thin outline for face -->
+  <ellipse cx="200" cy="210" rx="110" ry="130" fill="none" stroke="#e0a67d" stroke-width="1"/>
+
+  <!-- Left ear -->
+  <path d="M110 235 C100 220 100 260 120 270 C115 250 120 240 110 235 Z" fill="#f0d9b5"/>
+
+  <!-- Right ear -->
+  <path d="M290 220 C300 210 315 230 295 250 C290 235 295 225 290 220 Z" fill="#f0d9b5"/>
+
+  <!-- Hat Brim (on top) -->
+  <ellipse cx="200" cy="130" rx="95" ry="20" fill="#000"/>
+
+  <!-- Hat Top -->
+  <rect x="125" y="70" width="150" height="60" fill="#000" rx="15" ry="15"/>
+
+</svg>
