@@ -5,7 +5,7 @@ A full-stack **Movie & Series Streaming Platform** built with **React 19**, **Ty
 ---
 
 ## 📸 Project Preview
-![FlixMix Preview](public/assets/backdrops/RedFlower.jpg)
+![FlixMix Preview](main.png)
 
 ---
 
